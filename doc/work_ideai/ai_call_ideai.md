@@ -3,13 +3,15 @@
 ---
 ```mermaid
     graph TD
-    A([Get the path of GGUF and prompt]) --> B{Send to AI}
-    B -->|have return| C([Return])
-    B -->|no return or return null| D([return error])
+    A(["@Composable" 
+    Get the path of GGUF and prompt]) --> B("x = load ai by path(path of GGUF)")
+    B --> C
+    C{"send to x(prompt)" }
+    C -->|have return| D([Return])
+    C -->|no return or return null| E([return error])
 ```
 ---
 
-- needed use:
-    >io.github.ljcamargo:llamacpp-kotlin
+- at dependencies:
+    >implementation("io.github.ljcamargo:llamacpp-kotlin:0.5.3")
 
-<!--zzz-->
