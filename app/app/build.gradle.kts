@@ -36,6 +36,7 @@ android {
 }
 
 dependencies {
+    implementation("io.github.ljcamargo:llamacpp-kotlin:0.5.3")
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.compose.material3)
